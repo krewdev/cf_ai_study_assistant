@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Study Buddy</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/config.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Smart Study Buddy</h1>
+        <p>Study a topic with AI-powered quizzes. Tracks your progress.</p>
+      </header>
+
+      <section class="session">
+        <input id="topic-input" type="text" placeholder="Enter a topic (e.g., JavaScript closures)" />
+        <button id="start-btn">Start Session</button>
+        <div id="session-status" class="status">No active session</div>
+      </section>
+
+      <section class="controls">
+        <button id="ask-btn" disabled>Ask Question</button>
+        <button id="score-btn" disabled>Show Score</button>
+        <button id="reset-btn" disabled>Reset</button>
+      </section>
+
+      <main id="messages" class="messages"></main>
+
+      <footer class="composer">
+        <input id="message-input" type="text" placeholder="Type your answer or ask for score..." disabled />
+        <button id="send-btn" disabled>Send</button>
+      </footer>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>
+
+

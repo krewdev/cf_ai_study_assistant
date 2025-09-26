@@ -1,0 +1,22 @@
+name = "cf_ai_study_assistant"
+main = "src/worker.ts"
+compatibility_date = "2024-09-01"
+
+[ai]
+binding = "AI"
+
+[durable_objects]
+bindings = [
+  { name = "STUDY_SESSION", class_name = "StudySession" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["StudySession"]
+
+[vars]
+# In production, set this to your Pages origin (e.g., https://your-site.pages.dev)
+# Leaving it unset will allow all origins (development default)
+ALLOWED_ORIGIN = "https://cf-ai-study-buddy-frontend.pages.dev"
+
+

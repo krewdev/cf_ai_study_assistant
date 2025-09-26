@@ -1,0 +1,19 @@
+{
+  "name": "cf_ai_study_assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev -c wrangler.worker.toml",
+    "deploy": "wrangler deploy -c wrangler.worker.toml",
+    "typecheck": "tsc --noEmit",
+    "pages:dev": "wrangler pages dev ./frontend",
+    "pages:deploy": "wrangler pages deploy ./frontend --project-name=cf-ai-study-buddy-frontend",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240919.0",
+    "typescript": "^5.5.4",
+    "wrangler": "^4.40.0"
+  }
+}
